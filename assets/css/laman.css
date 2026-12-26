@@ -256,3 +256,8 @@ footer{background:var(--tar);padding:34px 0 38px;color:var(--perak);font-size:15
 img.tunggu{color:transparent;background:linear-gradient(100deg,var(--r1) 35%,var(--r2) 50%,var(--r1) 65%) 0 0/200% 100%;animation:rangka 1.3s linear infinite}
 .geser.tunggu img,.pentas.tunggu #statik{opacity:0;transition:none}.geser.tunggu::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,var(--r1) 35%,var(--r2) 50%,var(--r1) 65%) 0 0/200% 100%;animation:rangka 1.3s linear infinite}@keyframes rangka{to{background-position:-200% 0}}.geser.tunggu .garis{opacity:.35}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.buka{display:none}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* butang kecil semak kelayakan, selebar tajuk (26 Dis 2026) */
+.tajuk>div,.tajuk h1{width:max-content}
+.semakkecil{display:flex;align-items:center;justify-content:center;width:100%;min-height:38px;margin-top:7px;padding:0 6px;font-size:14px;white-space:nowrap;pointer-events:auto}
+@media(min-width:900px){.semakkecil{min-height:46px;margin-top:14px;font-size:18px}}
